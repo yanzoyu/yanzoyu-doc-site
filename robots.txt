@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yanzoyu.github.io/yanzoyu-doc-site/sitemap.xml
