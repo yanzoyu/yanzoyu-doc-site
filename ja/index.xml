@@ -6,19 +6,7 @@
     <description>日々の記録、技術メモ、試行錯誤。</description>
     <language>ja-JP</language>
     <generator>VitePress</generator>
-    <lastBuildDate>Sun, 18 Oct 2026 20:09:28 +0000</lastBuildDate>
     <atom:link href="https://yanzoyu.github.io/yanzoyu-doc-site/ja/index.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>こんにちは、世界</title>
-      <link>https://yanzoyu.github.io/yanzoyu-doc-site/ja/202610/1901/hello-world/</link>
-      <guid isPermaLink="true">https://yanzoyu.github.io/yanzoyu-doc-site/ja/202610/1901/hello-world/</guid>
-      <pubDate>Sun, 18 Oct 2026 20:09:28 +0000</pubDate>
-      <description>パソコンをいじり始めた人が必ず一度は通る道。それが、自分の手で「hello, world」を動かすことだ。</description>
-      <content:encoded>&lt;div style=&quot;position:relative;&quot;&gt;&lt;div&gt;&lt;p&gt;パソコンをいじり始めた人が必ず一度は通る道。それが、自分の手で「hello, world」を動かすことだ。&lt;/p&gt;&lt;img src=&quot;https://yanzoyu.github.io/yanzoyu-doc-site/assets/media/125a7d93404b-672.webp&quot; alt=&quot;hello, world&quot; width=&quot;1672&quot; height=&quot;941&quot; data-lqip=&quot;data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABwAwCdASoUAAsAPxFysFCsJqSisAgBgCIJZQCw7BrCdNSIu6AA99rvoOnBfwYuNVSuWAIn7PSYnKwa/AA=&quot;&gt;&lt;h2 id=&quot;「hello-world」の由来&quot; tabindex=&quot;-1&quot;&gt;「hello, world」の由来 &lt;a class=&quot;header-anchor&quot; href=&quot;#「hello-world」の由来&quot; aria-label=&quot;Permalink to &amp;quot;「hello, world」の由来&amp;quot;&quot;&gt;​&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;調べてみると、「hello, world」が最初に登場したのは、ブライアン・カーニハンが社内向けに書いた &lt;em&gt;A Tutorial Introduction to the Language B&lt;/em&gt; という技術文書だった。B 言語に代わって C 言語が使われるようになると、カーニハンは別の社内メモで、今の私たちにもなじみのある形を C で書いた。&lt;code&gt;printf(&amp;quot;hello, world&amp;quot;);&lt;/code&gt; だ。その後、デニス・リッチーと共著で『プログラミング言語 C』（&lt;em&gt;The C Programming Language&lt;/em&gt;）を出版。この本が大ベストセラーになり、最初のサンプルプログラムが「hello, world」を表示するものだったことから、プログラミングの第一歩として定着した。&lt;/p&gt;&lt;pre&gt;&lt;code&gt;&lt;span class=&quot;line&quot;&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; main&lt;/span&gt;&lt;span&gt;()&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&quot;line&quot;&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&amp;quot;hello, world&amp;quot;&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&quot;line&quot;&gt;&lt;span&gt;    return&lt;/span&gt;&lt;span&gt; 0&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&quot;line&quot;&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&quot;私にとっての「hello-world」&quot; tabindex=&quot;-1&quot;&gt;私にとっての「hello, world」 &lt;a class=&quot;header-anchor&quot; href=&quot;#私にとっての「hello-world」&quot; aria-label=&quot;Permalink to &amp;quot;私にとっての「hello, world」&amp;quot;&quot;&gt;​&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;コンピューターに触れ始めたころは、どうして「hello, world」を表示するんだろうと不思議だった。「hello, java」や「hello, javascript」でもいいのに、と。ところが、長く勉強しているうちに、ふと「hello, world」のほうがいい気がしてきた。理由は主に二つある。&lt;/p&gt;&lt;ol&gt;&lt;li&gt;情報技術の爆発的な発展は、人類にとって第三次技術革命だった。「hello, world」というひと言で、初心者がこの業界に、そして世界に、新しい仲間がやって来ると知らせる。そこに力強さと生命力を感じる。&lt;/li&gt;&lt;li&gt;コンピューターの分野では、何をするにも環境に左右されることが多い。「hello, world」を無事に表示できたら、たいていは基本的な環境が整ったということだ。これで環境の心配をせず、勉強に集中できる。&lt;/li&gt;&lt;/ol&gt;&lt;h2 id=&quot;なぜこのサイトの最初の記事にしたのか&quot; tabindex=&quot;-1&quot;&gt;なぜこのサイトの最初の記事にしたのか &lt;a class=&quot;header-anchor&quot; href=&quot;#なぜこのサイトの最初の記事にしたのか&quot; aria-label=&quot;Permalink to &amp;quot;なぜこのサイトの最初の記事にしたのか&amp;quot;&quot;&gt;​&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;技術的には、この記事が公開できたことで、サイトに必要な環境が整い、ひとまず使える段階まで来たと言える。これから少しずつ改良していくつもりだ。私自身にとっては、世界に向き合い、これからの暮らしの中で見たこと、得たこと、感じたことを書き留めていく心の準備ができたということでもある。だからこそ、この記事は私にとって特別な意味を持っている！&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content:encoded>
-      <category>雑記</category>
-    </item>
+
   </channel>
 </rss>
