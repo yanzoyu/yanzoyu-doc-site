@@ -6,7 +6,19 @@
     <description>생각과 기술, 일상의 실험을 기록합니다.</description>
     <language>ko-KR</language>
     <generator>VitePress</generator>
+    <lastBuildDate>Sun, 18 Oct 2026 20:09:28 +0000</lastBuildDate>
     <atom:link href="https://yanzoyu.github.io/yanzoyu-doc-site/ko/index.xml" rel="self" type="application/rss+xml"/>
-
+    <item>
+      <title>안녕, 세계</title>
+      <link>https://yanzoyu.github.io/yanzoyu-doc-site/ko/202610/1901/%EC%95%88%EB%85%95-%EC%84%B8%EA%B3%84/</link>
+      <guid isPermaLink="true">https://yanzoyu.github.io/yanzoyu-doc-site/ko/202610/1901/%EC%95%88%EB%85%95-%EC%84%B8%EA%B3%84/</guid>
+      <pubDate>Sun, 18 Oct 2026 20:09:28 +0000</pubDate>
+      <description>컴퓨터를 다루는 이 업계에서 모든 초보자가 입문할 때 반드시 거쳐야 하는 과정 중 하나는——직접 &apos;hello, world&apos; 프로젝트를 완성하는 것입니다.</description>
+      <content:encoded>&lt;div style=&quot;position:relative;&quot;&gt;&lt;div&gt;&lt;p&gt;컴퓨터를 다루는 이 업계에서 모든 초보자가 입문할 때 반드시 거쳐야 하는 과정 중 하나는——직접 “hello, world” 프로젝트를 완성하는 것입니다.&lt;/p&gt;&lt;img src=&quot;https://yanzoyu.github.io/yanzoyu-doc-site/assets/media/125a7d93404b-672.webp&quot; alt=&quot;hello, world&quot; width=&quot;1672&quot; height=&quot;941&quot; data-lqip=&quot;data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABwAwCdASoUAAsAPxFysFCsJqSisAgBgCIJZQCw7BrCdNSIu6AA99rvoOnBfwYuNVSuWAIn7PSYnKwa/AA=&quot;&gt;&lt;h2 id=&quot;hello-world-의-유래&quot; tabindex=&quot;-1&quot;&gt;“hello, world”의 유래 &lt;a class=&quot;header-anchor&quot; href=&quot;#hello-world-의-유래&quot; aria-label=&quot;Permalink to &amp;quot;“hello, world”의 유래&amp;quot;&quot;&gt;​&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;제가 찾아본 자료에 따르면 “hello, world”는 처음에 커니핸의 내부 기술 문서 &lt;em&gt;A Tutorial Introduction to the Language B&lt;/em&gt; 에 등장했습니다. C 언어가 B 언어를 대체한 후, 커니핸은 또 다른 내부 메모에서 C 언어로 현대적 인식에 더 부합하는 버전을 작성했습니다: &lt;code&gt;printf(&amp;quot;hello, world&amp;quot;);&lt;/code&gt;. 이후 커니핸과 데니스 리치가 공동 저술한 《C 프로그래밍 언어》(&lt;em&gt;The C Programming Language&lt;/em&gt;)가 출판되었습니다. 이 책은 매우 베스트셀러였고, 책의 첫 번째 예제 프로그램이 바로 “hello, world”를 출력하는 것이었기에, 그때부터 프로그래밍 입문 첫 수업이라는 전통적 지위를 확립했습니다.&lt;/p&gt;&lt;pre&gt;&lt;code&gt;&lt;span class=&quot;line&quot;&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; main&lt;/span&gt;&lt;span&gt;()&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;line&quot;&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&amp;quot;hello, world&amp;quot;&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;line&quot;&gt;&lt;span&gt;    return&lt;/span&gt;&lt;span&gt; 0&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;line&quot;&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&quot;저는-hello-world-를-어떻게-이해하나요&quot; tabindex=&quot;-1&quot;&gt;저는 “hello, world”를 어떻게 이해하나요? &lt;a class=&quot;header-anchor&quot; href=&quot;#저는-hello-world-를-어떻게-이해하나요&quot; aria-label=&quot;Permalink to &amp;quot;저는 “hello, world”를 어떻게 이해하나요?&amp;quot;&quot;&gt;​&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;사실 컴퓨터를 처음 접했을 때 저도 왜 꼭 “hello, world”를 출력해야 하는지 의문이 들었습니다. 왜 “hello, java”나 “hello, javascript”가 아닐까요? 그런데 이 업계에서 오래 공부하다 보니 갑자기 “hello, world”가 더 나은 것 같다는 생각이 들었습니다. 저는 그것이 주로 다음과 같은 점에서 좋다고 생각합니다:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;정보 기술의 폭발은 인류의 제3차 기술 혁명입니다. 초보자는 “hello, world”와 같은 문장으로 업계와 세계에 새로운 힘이 곧 도래할 것이라는 신호를 보내는데, 저는 이것이 매우 힘 있고 생명력이 있다고 생각합니다;&lt;/li&gt;&lt;li&gt;컴퓨터 업계는 다양한 방향에서 환경을 많이 타므로, “hello, world” 문자열을 성공적으로 출력하는 것은 초보자의 기본 환경이 모두 준비되었다는 뜻인 경우가 많습니다. 이후에는 환경에 대한 부담 없이 관련 기술을 열심히 배울 수 있습니다.&lt;/li&gt;&lt;/ol&gt;&lt;h2 id=&quot;왜-이-사이트는-이-글로-시작하나요&quot; tabindex=&quot;-1&quot;&gt;왜 이 사이트는 이 글로 시작하나요? &lt;a class=&quot;header-anchor&quot; href=&quot;#왜-이-사이트는-이-글로-시작하나요&quot; aria-label=&quot;Permalink to &amp;quot;왜 이 사이트는 이 글로 시작하나요?&amp;quot;&quot;&gt;​&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;이 글의 등장은 기술적으로 현재 문서 사이트의 관련 환경이 모두 갖춰져 최소 사용 가능 기준에 도달했으며, 이후 반복 작업이 안정적으로 추진될 것임을 의미합니다. 개인적으로는 제가 세계를 포용할 심리적 준비를 마쳤고, 앞으로 제 삶에서 보고 듣고 느낀 바를 기록하겠다는 뜻입니다. 따라서 저는 이 글이 저에게 매우 큰 의미가 있다고 생각합니다!&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</content:encoded>
+      <category>수필</category>
+    </item>
   </channel>
 </rss>
