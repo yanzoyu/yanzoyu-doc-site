@@ -3,7 +3,7 @@
   <channel>
     <title>Yanzo Yu</title>
     <link>https://yanzoyu.github.io/yanzoyu-doc-site/zh-cn/</link>
-    <description>一个记录想法、笔记和折腾过程的静态站点。</description>
+    <description>一个记录想法, 笔记和折腾过程的静态站点.</description>
     <language>zh-CN</language>
     <generator>VitePress</generator>
     <lastBuildDate>Sun, 18 Oct 2026 20:09:28 +0000</lastBuildDate>
