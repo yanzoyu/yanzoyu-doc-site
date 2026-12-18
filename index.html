@@ -2,61 +2,41 @@
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
-    <!--
-      `viewport-fit=cover` 必须与 `.vitepress/config.ts` 里覆盖的那一条保持一致:
-      缺了它, `env(safe-area-inset-*)` 恒为 0. 这个中转页会在 head 里立刻跳走,
-      但它自己也可能被短暂渲染, 所以同样要给对.
-    -->
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Yanzo Yu</title>
     <meta name="robots" content="noindex, follow" />
     <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0c0f0e" media="(prefers-color-scheme: dark)" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="alternate" hreflang="zh-CN" href="zh-cn/" />
-    <link rel="alternate" hreflang="en-US" href="en/" />
-    <link rel="alternate" hreflang="ja-JP" href="ja/" />
-    <link rel="alternate" hreflang="ko-KR" href="ko/" />
+    <link rel="icon" href="/yanzoyu-doc-site/favicon.svg" type="image/svg+xml" />
+ <link rel="alternate" hreflang="zh-CN" href="zh-cn/" />
+ <link rel="alternate" hreflang="en-US" href="en/" />
+ <link rel="alternate" hreflang="ja-JP" href="ja/" />
+ <link rel="alternate" hreflang="ko-KR" href="ko/" />
     <link rel="alternate" hreflang="x-default" href="zh-cn/" />
     <style>
-      :root {
-        color-scheme: light dark;
-      }
-      html {
-        background: #fbfbfa;
-      }
-      @media (prefers-color-scheme: dark) {
-        html {
-          background: #0c0f0e;
-        }
-      }
-      html.dark {
-        background: #0c0f0e;
-      }
+:root { color-scheme: light dark; }
+      html { background: #fbfbfa; color: #1d2120; font-family: system-ui, sans-serif; }
+      @media (prefers-color-scheme: dark) { html { background: #0c0f0e; color: #e8eceb; } }
+      html.dark { background: #0c0f0e; color: #e8eceb; }
+      main { max-width: 32rem; margin: 5rem auto; padding: 0 1.5rem; line-height: 1.7; }
+      a { color: #0f766e; text-decoration: none; }
+      a:hover { text-decoration: underline; }
     </style>
     <script>
-      ;(() => {
+;(() => {
         try {
           const pref = localStorage.getItem('vitepress-theme-appearance') || 'auto'
-          const dark =
-            pref === 'dark' ||
-            (pref === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          const dark = pref === 'dark' || (pref === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)
           if (dark) document.documentElement.classList.add('dark')
         } catch {}
-        window.location.replace(new URL('zh-cn/', window.location.href).href)
+        window.location.replace(new URL("zh-cn/", window.location.href).href)
       })()
     </script>
   </head>
   <body>
-    <noscript>
-      <p>
-        <a href="zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a> ·
-        <a href="en/" hreflang="en-US" lang="en-US">English</a> ·
-        <a href="ja/" hreflang="ja-JP" lang="ja-JP">日本語</a> ·
-        <a href="ko/" hreflang="ko-KR" lang="ko-KR">한국어</a>
-      </p>
-    </noscript>
+    <main>
+      <h1>Yanzo Yu</h1>
+      <p><a href="zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a> · <a href="en/" hreflang="en-US" lang="en-US">English</a> · <a href="ja/" hreflang="ja-JP" lang="ja-JP">日本語</a> · <a href="ko/" hreflang="ko-KR" lang="ko-KR">한국어</a></p>
+    </main>
   </body>
 </html>
