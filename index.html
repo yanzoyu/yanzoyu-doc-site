@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <!--
       `viewport-fit=cover` 必须与 `.vitepress/config.ts` 里覆盖的那一条保持一致:
-      缺了它,`env(safe-area-inset-*)` 恒为 0. 这个中转页会在 head 里立刻跳走,
+      缺了它, `env(safe-area-inset-*)` 恒为 0. 这个中转页会在 head 里立刻跳走,
       但它自己也可能被短暂渲染, 所以同样要给对.
     -->
     <meta
@@ -12,34 +12,51 @@
       content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
     <title>Yanzo Yu</title>
     <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c0f0e" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="alternate" hreflang="zh-CN" href="zh-cn/" />
+    <link rel="alternate" hreflang="en-US" href="en/" />
+    <link rel="alternate" hreflang="ja-JP" href="ja/" />
+    <link rel="alternate" hreflang="ko-KR" href="ko/" />
     <link rel="alternate" hreflang="x-default" href="zh-cn/" />
     <style>
-      /* 只负责底色, 避免暗色模式下闪一下白屏; 不渲染任何可见内容 */
       :root {
         color-scheme: light dark;
       }
       html {
-        background: #fff;
+        background: #fbfbfa;
       }
       @media (prefers-color-scheme: dark) {
         html {
-          background: #16171a;
+          background: #0c0f0e;
         }
+      }
+      html.dark {
+        background: #0c0f0e;
       }
     </style>
     <script>
-      window.location.replace(new URL('zh-cn/', window.location.href).href)
+      ;(() => {
+        try {
+          const pref = localStorage.getItem('vitepress-theme-appearance') || 'auto'
+          const dark =
+            pref === 'dark' ||
+            (pref === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          if (dark) document.documentElement.classList.add('dark')
+        } catch {}
+        window.location.replace(new URL('zh-cn/', window.location.href).href)
+      })()
     </script>
   </head>
   <body>
-    <!--
-      正常情况下这段永远不会被看到 (脚本在 head 里已经跳走).
-      只有禁用 JavaScript 时才会显示, 作为兜底入口.
-    -->
     <noscript>
-      <p><a href="zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a></p>
+      <p>
+        <a href="zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a> ·
+        <a href="en/" hreflang="en-US" lang="en-US">English</a> ·
+        <a href="ja/" hreflang="ja-JP" lang="ja-JP">日本語</a> ·
+        <a href="ko/" hreflang="ko-KR" lang="ko-KR">한국어</a>
+      </p>
     </noscript>
   </body>
 </html>
