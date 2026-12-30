@@ -1,0 +1,1 @@
+(()=>{let t;try{t=localStorage.getItem('vault-theme')}catch{}const d=t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',d);document.documentElement.style.colorScheme=d?'dark':'light'})()

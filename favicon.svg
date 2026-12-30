@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <style>
+    .bg { fill: #fbfbfa; stroke: #e3e5e1; }
+    .top { fill: #0f766e; }
+    .mid { stroke: #0f766e; opacity: 0.72; }
+    .bot { stroke: #0f766e; opacity: 0.42; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #131716; stroke: #252b2a; }
+      .top { fill: #4acdb4; }
+      .mid { stroke: #4acdb4; opacity: 0.78; }
+      .bot { stroke: #4acdb4; opacity: 0.48; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="30" height="30" rx="8" stroke-width="1.5" />
+  <path class="top" d="M16 7.5 25.5 12.6 16 17.7 6.5 12.6 16 7.5Z" />
+  <path class="mid" d="M7.5 16.9 16 21.5 24.5 16.9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="bot" d="M7.5 21.1 16 25.7 24.5 21.1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
